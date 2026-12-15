@@ -1,0 +1,2 @@
+[32mINFO    [0m test_allure_features:test_allure_features.py:122 Это сообщение уровня INFO через стандартный модуль logging
+[33mWARNING [0m test_allure_features:test_allure_features.py:123 Это предупреждение (WARNING) для отчета
